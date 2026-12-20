@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A Terraform lab for an HTTPS static website with a private Amazon S3 origin and CloudFront.">
+  <title>Cloud Infrastructure Lab | Kanishka Bernard</title>
+  <style>
+    :root { color-scheme: dark; font-family: system-ui, sans-serif; }
+    body { margin: 0; background: #0b1220; color: #e7edf7; line-height: 1.6; }
+    main { max-width: 920px; padding: 80px 24px; margin: auto; }
+    .eyebrow { color: #7dd3fc; text-transform: uppercase; letter-spacing: .12em; font-size: .8rem; }
+    h1 { font-size: clamp(2.2rem, 6vw, 4rem); line-height: 1.12; max-width: 750px; }
+    .lead { color: #b7c8de; max-width: 640px; font-size: 1.15rem; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 16px; margin: 44px 0; }
+    article { padding: 24px; border: 1px solid #29384d; border-radius: 12px; background: #111d30; }
+    h2 { font-size: 1.1rem; margin-top: 0; }
+    article p { color: #b7c8de; margin-bottom: 0; }
+    a { color: #7dd3fc; text-underline-offset: 4px; }
+    a:focus-visible { outline: 3px solid #7dd3fc; outline-offset: 6px; }
+    footer { border-top: 1px solid #29384d; padding-top: 24px; color: #b7c8de; }
+  </style>
+</head>
+<body>
+  <main>
+    <p class="eyebrow">Kanishka Bernard · Cloud &amp; DevOps</p>
+    <h1>Infrastructure defined in code.</h1>
+    <p class="lead">A practical Terraform lab for delivering a static website over HTTPS while keeping the storage origin private.</p>
+    <section class="grid" aria-label="Architecture">
+      <article><h2>Amazon S3</h2><p>A dedicated origin with public access blocked, ACLs disabled, and encryption at rest.</p></article>
+      <article><h2>Amazon CloudFront</h2><p>Content delivery with HTTPS redirection and signed requests to the S3 origin.</p></article>
+      <article><h2>Terraform</h2><p>Version-controlled resources, explicit website uploads, and tests using a mocked provider.</p></article>
+    </section>
+    <footer><a href="https://github.com/kanishkabernard/Terraform">Explore the source and deployment guide</a></footer>
+  </main>
+</body>
+</html>
